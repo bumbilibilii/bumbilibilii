@@ -12,10 +12,10 @@ Elazig, Turkiye &middot; Java &middot; Python &middot; Interactive 3D Web
 ### About Me
 
 - First-year **B.Sc. Software Engineering** student at Firat University (Faculty of Technology)
-- Focusing on **Java** fundamentals, algorithmic problem-solving, and clean CLI applications
+- Focusing on **Java** OOP, data structures, algorithmic problem-solving, and CLI tooling
 - Building interactive **3D web experiences** with React, Three.js, and `@pixiv/three-vrm`
-- Automating 3D asset workflows using **Python** (`trimesh`), **Blender**, and PowerShell
-- Exploring AI/ML fundamentals and student engineering projects
+- Automating 3D asset pipelines using **Python** (`trimesh`), **Blender**, and PowerShell
+- Interested in algorithms, developer utilities, and applied machine learning
 
 ---
 
@@ -42,10 +42,15 @@ Elazig, Turkiye &middot; Java &middot; Python &middot; Interactive 3D Web
 
 ---
 
-### Featured Repositories
+### Projects
 
 | Project | Stack | Highlights |
 | :--- | :--- | :--- |
+| [**student-gradebook**](https://github.com/bumbilibilii/student-gradebook) | Java (OOP) | Multi-class gradebook CLI with CSV persistence, GPA ranking, and course statistics |
+| [**pathfinding-visualizer**](https://github.com/bumbilibilii/pathfinding-visualizer) | HTML, CSS, JS | Interactive Canvas visualizer for BFS, Dijkstra, and A* with walls, weights, and mazes |
+| [**smart-file-organizer**](https://github.com/bumbilibilii/smart-file-organizer) | Python | Rule-based folder organizer with JSON config, `--dry-run` preview, and `--undo` rollback |
+| [**mesh-inspector**](https://github.com/bumbilibilii/mesh-inspector) | Python, `trimesh` | Geometry health inspector for STL/OBJ/GLB meshes with JSON and CSV reports |
+| [**flowchart-dot-generator**](https://github.com/bumbilibilii/flowchart-dot-generator) | Python | Converts validated JSON flow specifications into styled Graphviz `.dot` diagrams |
 | [**java-uni-toolkit**](https://github.com/bumbilibilii/java-uni-toolkit) | Java | Final score calculator, 4.00 GPA tool, secure password generator, and base converter |
 | [**python-stl-to-glb-cli**](https://github.com/bumbilibilii/python-stl-to-glb-cli) | Python, `trimesh` | Batch STL-to-GLB 3D mesh conversion CLI with scaling and centering |
 | [**pomodoro-focus-web**](https://github.com/bumbilibilii/pomodoro-focus-web) | HTML, CSS, JS | Single-file focus timer with SVG ring, Web Audio chime, and `localStorage` stats |
